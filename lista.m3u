@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://wikimedia.org" group-title="Canais Abertos",TV Brasil
+https://ebc.com.br
+
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://wikimedia.org" group-title="Canais Abertos",TV Cultura
+https://uol.com.br
+
+#EXTINF:-1 tvg-id="NASATV.us" tvg-name="NASA TV" tvg-logo="https://wikimedia.org" group-title="Ciência e Educação",NASA TV Public
+https://akamaized.net
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://wikimedia.org" group-title="Notícias",Record News
+https://ottera.tv

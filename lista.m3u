@@ -11,3 +11,19 @@ https://akamaized.net
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://wikimedia.org" group-title="Notícias",Record News
 https://ottera.tv
+#EXTM3U
+
+#EXTINF:-1 tvg-id="NightOfTheLivingDead.1968" tvg-name="A Noite dos Mortos-Vivos (1968)" tvg-logo="https://wikimedia.org" group-title="Filmes On-Demand",A Noite dos Mortos-Vivos (1968)
+https://archive.org
+
+#EXTINF:-1 tvg-id="BigBuckBunny.2008" tvg-name="Big Buck Bunny (Animação)" tvg-logo="https://wikimedia.org" group-title="Filmes On-Demand",Big Buck Bunny (Animação)
+https://googleapis.com
+
+#EXTINF:-1 tvg-id="Sintel.2010" tvg-name="Sintel (Fantasia / Animação)" tvg-logo="https://wikimedia.org" group-title="Filmes On-Demand",Sintel (Fantasia / Animação)
+https://googleapis.com
+
+#EXTINF:-1 tvg-id="TearsOfSteel.2012" tvg-name="Tears of Steel (Ficção Científica)" tvg-logo="https://wikimedia.org" group-title="Filmes On-Demand",Tears of Steel (Ficção Científica)
+https://googleapis.com
+
+#EXTINF:-1 tvg-id="Nosferatu.1922" tvg-name="Nosferatu (1922 - Clássico)" tvg-logo="https://wikimedia.org" group-title="Filmes On-Demand",Nosferatu (1922 - Clássico)
+https://archive.org
